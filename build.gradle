@@ -36,7 +36,7 @@ dependencies {
 }
 
 processResources {
-	def props = [version: project.mod_version, mc_version: project.minecraft_version]
+	def props = [version: project.mod_version, mc_version: project.minecraft_version, volytrafly_version: project.volytrafly_version]
 	inputs.properties props
 	filesMatching("fabric.mod.json") {
 		expand props

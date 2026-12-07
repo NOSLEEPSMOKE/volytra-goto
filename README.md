@@ -4,9 +4,7 @@ A [Meteor Client](https://meteorclient.com) addon that flies you somewhere with 
 walks you somewhere: give it coordinates, it plans a 3D route through the chunks it can see and steers
 [VolytraFly](https://github.com/Volizray/VolytraFly-Addon) along it, through Nether caves as well as open sky.
 
-**This is the Minecraft 26.2 branch.** The flight logic is the same code as the 1.21.11 version on the
-[main branch](https://github.com/NoSleepSmoke/volytra-goto), carried over to Minecraft 26.2, Meteor Client for 26.2 and
-VolytraFly 0.1.2. All of the testing so far was done on 1.21.11.
+**This is the Minecraft 26.2 branch.** Use Meteor Client and VolytraFly builds for Minecraft 26.2.
 
 It was built and tested on 6b6t, and its timing is tuned to what that server accepts. It is a hacked-client module:
 only use it on servers whose rules allow that.
@@ -25,7 +23,7 @@ only use it on servers whose rules allow that.
 
 - Minecraft 26.2 with Fabric Loader (Java 25)
 - Meteor Client (for 26.2)
-- VolytraFly 0.1.2 (the 26.2 jar)
+- VolytraFly 0.1.3 or newer (the 26.2 jar)
 
 ## Install
 
