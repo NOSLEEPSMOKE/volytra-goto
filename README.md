@@ -21,7 +21,7 @@ hacked-client module: only use it on servers whose rules allow that.
 
 - Minecraft 1.21.11 with Fabric Loader
 - Meteor Client (for 1.21.11)
-- VolytraFly 0.1.1
+- VolytraFly 0.1.3 or newer (the 1.21.11 jar)
 
 ## Install
 

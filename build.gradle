@@ -36,10 +36,10 @@ dependencies {
 }
 
 processResources {
-	def version = project.mod_version
-	inputs.property "version", version
+	def props = [version: project.mod_version, volytrafly_version: project.volytrafly_version]
+	inputs.properties props
 	filesMatching("fabric.mod.json") {
-		expand "version": version
+		expand props
 	}
 }
 
